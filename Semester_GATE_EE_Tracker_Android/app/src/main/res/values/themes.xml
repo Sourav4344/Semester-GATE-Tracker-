@@ -1,0 +1,7 @@
+<resources>
+    <style name="Theme.EETracker" parent="android:Theme.DeviceDefault.Light.NoActionBar">
+        <item name="android:windowBackground">@color/bg_light</item>
+        <item name="android:statusBarColor">@color/primary</item>
+        <item name="android:navigationBarColor">@color/bg_light</item>
+    </style>
+</resources>
